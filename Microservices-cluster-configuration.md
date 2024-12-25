@@ -1,9 +1,9 @@
 - Create git repository to contain configuration data for cluster
 - Go to master node UI and run configure job -> cluster configuration 
 - Point git repository
-- Place `.drom.yaml` file in repo root:
+- Place `.dorm_cluster.yaml` file in repo root:
 
-```toml
+```yaml
 env:
   # global cluster configuration
   # available in all services
@@ -22,7 +22,7 @@ env:
       debug: false
 ```
 
-In service auth, configuration will be available as following environment varibales:
+In service auth, configuration will be available as following environment variables:
 
 ```
   DORM_CLUSTER_GLOBAL_DB_HOTS
