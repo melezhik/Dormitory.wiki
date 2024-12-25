@@ -42,3 +42,5 @@ The same logic for service api:
 ```
 
 
+
+Wait till dorm sync all changes across a cluster
