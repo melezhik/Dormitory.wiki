@@ -9,7 +9,7 @@ dorm node init --master # remember SPARKY_TOKEN, you'll need the one when instal
 ```
 
 - Install some worker nodes ( see next section ) 
-- Run sparky job, called configure
+- Go to master node UI (http://127.0.0.1:3000), run config cluster job -> add worker nodes 
 - Point list of worker nodes in format  of ip1, ip2, ipN, where ip is IP address 
 
 
