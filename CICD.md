@@ -10,3 +10,10 @@ build:
   command: make && make install # specify build command 
   run: ./app --foo --bar # setup run command for service, notice you don't need to demonize it 
 ```
+
+# Languages and stacks supported by dorm 
+
+- Raku/Cro
+- Go
+- Python/Flask
+
