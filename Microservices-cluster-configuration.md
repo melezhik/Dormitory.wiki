@@ -1,7 +1,6 @@
-- Create git repository to contain configuration data for cluster
-- Go to master node UI and run configure job -> cluster configuration 
-- Point git repository
-- Place `.dorm_cluster.yaml` file in repo root:
+- Create git repository to hold configuration data for cluster
+- Go to master node UI and run configure job -> cluster configuration -> point git repository
+- Place `.dorm_cluster.yaml` file in git repo root:
 
 ```yaml
 env:
