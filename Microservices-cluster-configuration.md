@@ -21,7 +21,7 @@ env:
       debug: false
 ```
 
-In service auth, configuration will be available as following environment variables:
+In service “auth”, configuration will be available as following environment variables:
 
 ```
   DORM_CLUSTER_GLOBAL_DB_HOST
@@ -31,7 +31,7 @@ In service auth, configuration will be available as following environment variab
   DORM_SERVICE_AUTH_TYPE
 ```
 
-The same logic for service api:
+The same logic applies for service “api”:
 
 ```
   DORM_CLUSTER_GLOBAL_DB_HOST
