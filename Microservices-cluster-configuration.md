@@ -29,6 +29,7 @@ In service “auth”, configuration will be available as following environment 
   DORM_CLUSTER_GLOBAL_DB_USER
   DORM_CLUSTER_GLOBAL_DB_PASS
   DORM_SERVICE_AUTH_TYPE
+  DORM_SERVICE_AUTH_DEBUG
 ```
 
 The same logic applies for service “api”:
@@ -39,6 +40,7 @@ The same logic applies for service “api”:
   DORM_CLUSTER_GLOBAL_DB_USER
   DORM_CLUSTER_GLOBAL_DB_PASS
   DORM_SERVICE_API_VERSION
+  DORM_SERVICE_API_DEBUG
 ```
 
 Wait till dorm sync all changes across a cluster
