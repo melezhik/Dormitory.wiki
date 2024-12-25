@@ -14,10 +14,10 @@ env:
   # service specific configuration
   services:
     auth:
-      port: 8080
+      type: simple
       debug: true
     api:
-      port: 443
+      version: 0.0.1
       debug: false
 ```
 
@@ -28,7 +28,7 @@ In service auth, configuration will be available as following environment variab
   DORM_CLUSTER_GLOBAL_DB_NAME
   DORM_CLUSTER_GLOBAL_DB_USER
   DORM_CLUSTER_GLOBAL_DB_PASS
-  DORM_SERVICE_AUTH_DEBUG
+  DORM_SERVICE_AUTH_TYPE
 ```
 
 The same logic for service api:
@@ -38,9 +38,9 @@ The same logic for service api:
   DORM_CLUSTER_GLOBAL_DB_NAME
   DORM_CLUSTER_GLOBAL_DB_USER
   DORM_CLUSTER_GLOBAL_DB_PASS
-  DORM_SERVICE_API_DEBUG
+  DORM_SERVICE_API_VERSION
 ```
 
-
-
 Wait till dorm sync all changes across a cluster
+
+`.dorm_cluster.yaml` provides default values for configuration, they could be overridden via master node UI as well.
