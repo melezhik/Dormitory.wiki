@@ -25,11 +25,21 @@ env:
 In service auth, configuration will be available as following environment variables:
 
 ```
-  DORM_CLUSTER_GLOBAL_DB_HOTS
+  DORM_CLUSTER_GLOBAL_DB_HOST
   DORM_CLUSTER_GLOBAL_DB_NAME
   DORM_CLUSTER_GLOBAL_DB_USER
   DORM_CLUSTER_GLOBAL_DB_PASS
   DORM_SERVICE_AUTH_DEBUG
 ```
 
-The same logic for service api
+The same logic for service api:
+
+```
+  DORM_CLUSTER_GLOBAL_DB_HOST
+  DORM_CLUSTER_GLOBAL_DB_NAME
+  DORM_CLUSTER_GLOBAL_DB_USER
+  DORM_CLUSTER_GLOBAL_DB_PASS
+  DORM_SERVICE_API_DEBUG
+```
+
+
