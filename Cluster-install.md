@@ -10,8 +10,9 @@ dorm node init --master # remember SPARKY_TOKEN, you'll need the one when instal
 
 - Install some worker nodes ( see next section ) 
 - Go to master node UI (http://127.0.0.1:3000), run config cluster job -> add worker nodes 
-- Point list of worker nodes in format  of ip1, ip2, ipN, where ip is IP address 
+- Point list of worker nodes in format  of ip1, ip2, ipN, where ip-i is IP address of worker node
 
+Wait till dorm sync changes across cluster 
 
 # Configuring worker node
 
