@@ -1,4 +1,4 @@
-CICD is backed into Dormitory system, so only little efforts required to setup then one
+CICD is backed into Dormitory system, so only little efforts are required to setup the one
 
 - configure new service according [the wiki](https://github.com/melezhik/Dormitory/wiki/Cluster-install#configuring-services)
 - dorm will try it's best to guess underlying language and stack to build a project (should it be Raku, Golang or Python) and deploy new build to cluster
