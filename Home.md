@@ -5,7 +5,7 @@ Welcome to the Dormitory wiki!
 ```
 ssh master_node
 zef install --/test Dormitory
-dorm bootstrap --master # remember SPARKY_TOKEN, you'll need the one when installing worker nodes
+dorm node init --master # remember SPARKY_TOKEN, you'll need the one when installing worker nodes
 ```
 
 - Install some worker nodes ( see next section ) 
@@ -18,5 +18,5 @@ dorm bootstrap --master # remember SPARKY_TOKEN, you'll need the one when instal
 ```
 ssh worker_node
 zef install --/test Dormitory
-dorm bootstrap --worker # add the same SPARKY_TOKEN you get during master node install 
+dorm node init --worker # add the same SPARKY_TOKEN you get during master node install 
 ```
