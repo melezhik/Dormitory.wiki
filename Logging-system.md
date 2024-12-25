@@ -2,5 +2,5 @@ Dormitory provides a logging API to search logs across entire cluster amount var
 
 - Go to master node UI
 - Run cluster logs job 
-- Points a services and optionally 
+- Point a service and optionally 
 search pattern 
