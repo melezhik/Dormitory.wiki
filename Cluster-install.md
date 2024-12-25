@@ -21,3 +21,14 @@ ssh worker_node
 zef install --/test Dormitory
 dorm node init --worker # add the same SPARKY_TOKEN you get during master node install 
 ```
+
+# Configuring services
+
+Service are ... just microservices that constitute to cluster, miccroservirces could be writing in any programming language, they get run
+on different port to avoid conflicts and are accessible within cluster and for external user, to add service:
+
+- Go to master node UI (http://127.0.0.1:3000), run config cluster job -> add/configure services
+- Point a git repository with service source code
+- Point tcp port
+- 
+
