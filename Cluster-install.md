@@ -1,6 +1,9 @@
 Welcome to the Dormitory wiki!
 
-# Configuring master node 
+# Configuring master node
+
+
+Master node is a heart and brain of cluster. It configures and deploys services onto worker nodes and provides load balancer to handle all internal and external traffic. 
 
 ```
 ssh master_node
@@ -15,6 +18,8 @@ dorm node init --master # remember SPARKY_TOKEN, you'll need the one when instal
 Wait till dorm sync changes across cluster 
 
 # Configuring worker node
+
+Worker nodes run services and are used for horizontal auto scaling, thus the same serve may have many of its copies get run across many worker nodes, master node’s Nginx load balance external and internal traffic across cluster.
 
 ```
 ssh worker_node
