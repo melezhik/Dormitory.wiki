@@ -19,7 +19,7 @@ Wait till dorm sync changes across cluster
 
 # Configuring worker node
 
-Worker nodes run services and are used for horizontal auto scaling, thus the same serve may have many of its copies get run across many worker nodes, master node’s Nginx load balance external and internal traffic across cluster.
+Worker nodes run services and are used for horizontal auto scaling, thus the same service may have many copies get run across many worker nodes, while master node’s Nginx load balances external and internal traffic  to them
 
 ```
 ssh worker_node
