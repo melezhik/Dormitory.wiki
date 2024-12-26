@@ -1,1 +1,1 @@
-You've got it! Swagger is installed into dorm system as external services integration, follow this[wiki](https://github.com/melezhik/Dormitory/wiki/External-services-integrations) on how to setup and configure swagger for use in dormitory cluster services. 
+You've got it! Swagger is installed into dorm system as an external services integration, follow this [wiki](https://github.com/melezhik/Dormitory/wiki/External-services-integrations) on how to setup and configure swagger for usage in dormitory cluster services. 
