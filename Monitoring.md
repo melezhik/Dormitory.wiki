@@ -1,0 +1,1 @@
+There is no embedded monitoring system for dormitory, how this could be easily achieved by integrating with some well known monitoring systems like Zabix or Grafana, check external services integration [wiki](https://github.com/melezhik/Dormitory/wiki/External-services-integrations) on how to add external systems to dormitory cluster.
